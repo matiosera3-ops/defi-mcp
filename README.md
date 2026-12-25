@@ -1,5 +1,7 @@
 # defi-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-matiosera3-ops-defi-mcp-dcf8763f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-matiosera3-ops-defi-mcp-dcf8763f)
+
 An MCP (Model Context Protocol) server that gives AI agents direct, on-chain access to DeFi data on EVM chains — wallet balances, Aave v3 lending positions, and live token prices, with no centralized API in the middle.
 
 **Status:** Live and functional. 5 tools available today, more on the roadmap.
